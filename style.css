@@ -1,0 +1,135 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.container{
+    height: 100vh;
+    width: 100%;
+    background-color: #01473B;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.box{
+    height: 650px;
+    width: 1200px;
+    background-color: #F8F8F8;
+    padding: 10px;
+    position: relative;
+    
+}
+.header{
+    padding: 10px;
+    display: flex;
+    justify-content: space-between;
+}
+.header button{
+    border: none;
+    background: none;
+}
+.list
+{
+    display:flex;
+    justify-content: space-evenly;
+}
+.first{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.list{
+    list-style: none;
+    gap: 20px;
+}
+.first h2{
+    color: #01473B;
+}
+.big{
+    display: flex;
+    align-items: flex-end;
+    padding: 5px;
+}
+.big h1{
+    font-size: 15vw;
+    font-weight: 900;
+    line-height: 0.85;
+    transform: scaleX(0.5);
+    transform-origin: left;
+    letter-spacing: -0.02em;
+    color:#01473B ;
+    text-transform: uppercase;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    z-index: 1;
+}
+.img img{
+    height: 600px;
+    width: 700px;
+    background: transparent;
+    z-index: 2;
+    position: absolute;
+    bottom: 50px;
+    left: 200px;
+    
+    
+}
+.two p{
+  font-size: 15px;  
+  z-index: 3;
+  position: relative;
+  right: 100px;
+    
+}
+.content{
+    display: flex;
+    align-items: center;
+}
+.two{
+    display: flex;
+    justify-content: space-evenly;
+    flex-direction: column;
+    gap: 20px;
+}
+#button{
+    position: relative;
+    right: 100px;
+    padding: 10px;
+    border-radius: 20px;
+    background-color: #01473B;
+    color: #F8F8F8;
+}
+.two h5{
+    position: relative;
+ top: 100px;
+ left: 80px;
+}
+.footer{
+    position: relative;
+    top: 90px;
+    border-radius: 15px;
+    border: 1px solid grey;
+    padding: 25px;
+    display: flex;
+    justify-content: space-evenly;
+}
+.class1 h4{
+    color: #01473B;
+
+}
+.cricle{
+    display: flex;
+    align-items: center;
+    color: #01473B;
+    text-align: center;
+    height: 100px;
+    width: 100px;
+    border-radius: 50px;
+    background-color: #DBF861;
+    position: relative;
+    right: 72%;
+    bottom: 140px;
+    z-index: 2;
+}
+.cricle h2{
+padding: 20px;
+}
